@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { FaDiscord, FaFacebook } from "react-icons/fa";
+import { FaDiscord, FaFacebook, FaGlobe } from "react-icons/fa";
 interface Game {
   name: string;
   desc: string;
@@ -97,7 +97,7 @@ export default function Home() {
           </div>
 
           {/* Bottom Row - 2 Games (Centered) */}
-          <div className="flex justify-center gap-8">
+          <div className="flex flex-wrap justify-center gap-8">
             {games.slice(3, 5).map((game) => (
               <div
                 key={game.name}
@@ -159,11 +159,17 @@ export default function Home() {
               <FaFacebook className="text-xl" />
               <span className="font-medium">Facebook</span>
             </a>
+            <a
+              href="https://colorina-resume.vercel.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center gap-2 px-4 py-2 rounded-full bg-zinc-800 border border-zinc-700 hover:bg-emerald-600 hover:shadow-[0_0_20px_rgba(16,185,129,0.6)] transition-all duration-300"
+            >
+              <FaGlobe className="text-xl" />
+              <span className="font-medium">Portfolio</span>
+            </a>
           </div>
 
-          <p className="text-zinc-500">
-            © {new Date().getFullYear()} Lance Colorina. All rights reserved.
-          </p>
         </footer>
       </main>
     </div>
