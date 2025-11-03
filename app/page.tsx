@@ -14,7 +14,7 @@ export default function Home() {
       desc: "Classic strategy reborn with modern visuals.",
       opinion:
         "It was a childhood game that I only saw my uncles play. Finally experiencing the campaign and multiplayer is a trip I always kinda come back to everytime.",
-      img: "/w3.png",
+      img: "/W3.png",
     },
     {
       name: "Valorant",
@@ -139,7 +139,7 @@ export default function Home() {
             💬 Want to team up or chat? Reach me on:
           </p>
 
-          <div className="flex justify-center gap-6 mb-6">
+          <div className="flex flex-wrap justify-center gap-6 mb-6">
             <a
               href="https://discordapp.com/users/913177788998094899"
               target="_blank"
